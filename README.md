@@ -16,5 +16,5 @@ This repository contains my weekly assignments, practice programs, and projects 
 * **Tools:** VS Code, Git & GitHub
 
 ## 👤 Author
-* **GitHub:** [@callme-deva](https://github.com/callme-deva)
-*
+* **GitHub:** [@callme-deva]
+* [https://github.com/callme-deva]
