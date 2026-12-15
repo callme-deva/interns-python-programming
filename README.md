@@ -8,13 +8,12 @@ This repository contains my weekly assignments, practice programs, and projects 
 | :--- | :--- | :--- | :--- |
 | **Week 1** | [`week-1`](./week-1) | ✅ Completed | Basic Python programs and fundamentals |
 | **Week 2** | [`week-2`](./week-2) | ✅completed | Loops and List |
-| **Week 3** | [`week-3`](./week-3) |  ✅ Completed | Week 3 assignment |
-| **Week 4** | `week-4` | ⏳ Upcoming | Week 4 assignment / Final project |
+| **Week 3** | [`week-3`](./week-3) |  ✅ Completed | Functions & Dictionaries |
+| **Week 4** | [`week-4`](./week-4) | ✅ Completed| Mini Project: Expense Tracker |
 
 ## 🛠️ Technologies Used
 * **Language:** Python 3
-* **Tools:** VS Code, Git & GitHub
+* **Tools:** VS Code, Google Colab, Git & GitHub
 
 ## 👤 Author
-* **GitHub:** [@callme-deva]
-* [https://github.com/callme-deva]
+[![GitHub](https://img.shields.io/badge/GitHub-@callme--deva-181717?style=flat&logo=github)](https://github.com/callme-deva)
